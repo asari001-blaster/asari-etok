@@ -1,0 +1,57 @@
+body {
+   
+   text-align: center;
+   font-size: 1.1rem;
+   font-family: Helvetica,;
+   color: rgb(58, 58, 58);
+
+}
+
+.first-div{
+    padding: 50px;
+    background-color: #84b8e9;
+    color: #EAF6F6;
+    margin-bottom: 30px;
+}
+hr{
+    border-style: dotted;
+    border-bottom: 0;
+    border-width: 5px;
+    width: 20%;
+    color: #89a1b8;
+
+}
+    
+
+h1{
+    margin-bottom:30px;
+    display: block;
+    font-size: 2.5rem;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+    font-family: Verdana, Tahoma, sans-serif;
+}
+.my-devs{
+    width: 50%;
+    margin: auto;
+
+}
+
+.my-photo{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    margin: auto 0 auto 0; 
+}
+.skills {
+    width: 50%;
+    margin: auto;
+    
+}
+.web{
+    text-decoration: underline;
+}
